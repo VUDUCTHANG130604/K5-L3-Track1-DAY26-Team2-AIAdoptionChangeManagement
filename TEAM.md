@@ -1,29 +1,35 @@
 # TEAM — Danh sách thành viên nhóm
 
-**Trạng thái hồ sơ.** Team2 có hai thành viên. Nhóm sẽ bổ sung họ tên và MSSV thành viên 2, sau đó từng người xác nhận phần đóng góp trước khi nộp.
+**Trạng thái hồ sơ.** Team2 có hai thành viên. Danh sách và các mục đóng góp đã được từng người xác nhận ngày 12/12/2026.
 
 - **Tên nhóm:** Team2
 - **Nhóm trưởng:** Vũ Đức Thắng
 
 ## Thành viên
 
-| STT | Họ và tên | MSSV | Vai trò | Phân công |
-|---:|---|---|---|---|
-| 1 | Vũ Đức Thắng | 2A202603601 | Nhóm trưởng · Điều phối và quyết định | Chốt phạm vi W1/W2, duyệt memo và hồ sơ nộp. Trong pilot, đối chiếu độc lập khi thành viên 2 rà. |
-| 2 | Chờ bổ sung | Chờ bổ sung | Phụ trách workflow, đo lường và QA | Rà AS-IS/TO-BE, kiểm công thức và ngưỡng, đối chiếu dashboard với memo. Trong pilot, thực hiện lượt rà W1/W2 và đối chiếu độc lập khi nhóm trưởng trực tiếp rà. |
+| STT | Họ và tên     | MSSV        | Vai trò                               | Phân công                                                                                                                                                                                              |
+| --: | ------------- | ----------- | ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+|   1 | Vũ Đức Thắng  | 2A202603601 | Nhóm trưởng · Điều phối và quyết định | Chốt phạm vi W1/W2, duyệt memo và hồ sơ nộp. Trong pilot, đối chiếu độc lập khi thành viên 2 rà.                                                                                                       |
+|   2 | Bùi Mạnh Linh | 2A202603539 | Phụ trách workflow, đo lường và QA    | Rà AS-IS/TO-BE, kiểm công thức và ngưỡng, đối chiếu dashboard với memo, sửa dashboard và memo theo mẫu của đề. Trong pilot, thực hiện lượt rà W1/W2 và đối chiếu độc lập khi nhóm trưởng trực tiếp rà. |
 
 ## INDIVIDUAL — Đóng góp của từng thành viên
 
-Mỗi thành viên xác nhận phần việc đã thực hiện và điều đã học. Các mục chờ xác nhận bên dưới nêu nội dung cần kiểm trước khi ghi nhận đóng góp cá nhân.
+Mỗi thành viên đã xác nhận phần việc đã thực hiện và điều đã học.
 
 ### Vũ Đức Thắng · 2A202603601
 
-- **Công việc đã làm:** Đã có thông tin nhóm trưởng và xác nhận quy mô hai người. Chờ nhóm trưởng xác nhận phần điều phối, phạm vi và nội dung memo đã trực tiếp rà.
-- **Minh chứng:** Bảng thành viên ở trên. Phần phạm vi và quyết định là các mục được phân công xác nhận. [Dashboard v2](report/dashboard-v2.md) · [Memo quyết định](report/decision-memo.md).
-- **Điều đã học, chờ xác nhận:** Có thể đưa ra quyết định Sửa khi dữ liệu chưa đủ bằng cách ghi rõ điều kiện để đổi quyết định, ai cần đo và lúc nào kiểm lại.
+- **Công việc đã làm:** Điều phối nhóm, xác nhận quy mô hai người và danh sách thành viên. Soạn bản đầu của dashboard v2 và memo: phạm vi W1/W2, bằng chứng E1–E3, chỉ số M1–M3 và quy tắc quyết định. Điền TEAM.md, thêm liên kết bài làm vào README. Duyệt bản sửa theo mẫu của Bùi Mạnh Linh trước khi nộp.
+- **Minh chứng:** Commit `61b21ee` trên nhánh `main`. [Dashboard v2](report/dashboard-v2.md) · [Memo quyết định](report/decision-memo.md).
+- **Điều đã học:** Có thể đưa ra quyết định Sửa khi dữ liệu chưa đủ bằng cách ghi rõ điều kiện để đổi quyết định, ai cần đo và lúc nào kiểm lại.
 
-### Thành viên 2 · Chờ bổ sung họ tên và MSSV
+### Bùi Mạnh Linh · 2A202603539
 
-- **Công việc đã làm:** Chờ thành viên xác nhận các mục đã trực tiếp kiểm trong luồng AS-IS/TO-BE, công thức M1–M3 và đối chiếu memo. Ghi rõ tình huống đã kiểm, lỗi phát hiện và bản sửa nếu có.
-- **Minh chứng:** Phần thiết kế can thiệp, Khối B và quy tắc quyết định là nơi đối chiếu phần QA được giao. Bổ sung mục cụ thể đã kiểm sau khi thành viên xác nhận. [Dashboard v2](report/dashboard-v2.md).
-- **Điều đã học, chờ xác nhận:** Có thể kiểm bằng tình huống biên để thấy khi nào chất lượng hoặc tỷ lệ làm lại khiến quy trình cần Sửa, dù thời gian xử lý đã đạt.
+- **Công việc đã làm:**
+  - **Rà AS-IS/TO-BE W1/W2.** Kiểm để hai luồng giữ cùng mốc nhận và mốc bàn giao, nhờ vậy M2 so được trước và sau. Gắn từng bước TO-BE với Just Me hoặc Delegated theo Mollick, chốt rằng Codex không bao giờ đánh Đạt và không bước nào là Automated.
+  - **Kiểm công thức và ngưỡng M1–M3.** Bổ sung W2.5, nên mẫu số M1 đổi thành 4 mục cho mỗi ca W1 và 5 mục cho mỗi ca W2. Tính lại bảng giả lập (45/50 = 90% thì Tiếp tục, 44/50 = 88% thì Sửa). Thêm ca biên M2 đạt nhưng M3 xấu, và quy tắc ưu tiên chất lượng khi chỉ số trái chiều.
+  - **Đối chiếu dashboard với memo, ghi lại thành E4.** Bảng kết quả ở commit `61b21ee` ghi W2 4/4 Đạt, nhưng Khối A thiếu 2/6 cột của mẫu, Khối B gộp Owner với Hành động nếu xấu, và memo chưa có bước tiếp theo theo owner và hạn.
+  - **Sửa dashboard và memo theo mẫu của đề.** Thêm chuỗi logic, bảng chọn framework kèm lý do, tách A1 (Workflow) và A2 (Tin cậy), tách cột Owner và Hành động nếu xấu ở Khối B, thêm gate ngày 0, bảng tự rà và lượt rà 2. Viết lại memo theo 5 ý, kèm bảng việc tiếp theo có owner, hạn và cách kiểm lại.
+- **Minh chứng:** [Dashboard v2](report/dashboard-v2.md): mục 2.2 (E4), mục 2.3, Khối A, mục 3.1–3.2, Khối B, mục 5–7. [Memo quyết định](report/decision-memo.md): mục 1–5 và ghi chú sử dụng AI. Commit sửa bài của Bùi Mạnh Linh trên nhánh `main`.
+- **Điều đã học:**
+  - Kiểm bằng tình huống biên cho thấy chất lượng hoặc tỷ lệ làm lại có thể buộc chọn Sửa, kể cả khi thời gian xử lý đã đạt.
+  - Một checklist ra kết quả “Đạt” chỉ đáng tin bằng bộ tiêu chí phía sau nó. Vì vậy tiêu chí phải bám nguồn gốc của đề và cần có lớp kiểm độc lập.
